@@ -59,7 +59,7 @@ function StudentProfile({ student, isOnline, onToggleStatus }) {
         </div>
 
         <button className="status-button" onClick={onToggleStatus}>
-          {isOnline ? "Switch to Offline" : "Switch to Online"}
+          <p>{isOnline ? "Switch to Offline" : "Switch to Online"}</p>
         </button>
       </div>
     </div>

@@ -114,6 +114,20 @@ body {
 .section {
   margin-top: 20px;
 }
+.status-section {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  text-align: left;
+  gap: 0;
+}
+
+.status-section .status-button {
+  display: block;
+  align-self: flex-start;
+  margin: 12px 0 0 0;
+}
 
 .section h2 {
   font-size: 18px;
